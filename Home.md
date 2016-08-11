@@ -28,6 +28,7 @@ And to optimize various processes
 Now we will install pip
 
 **wget https://bootstrap.pypa.io/get-pip.py**
+
 **sudo python get-pip.py**
 
 We can create virtual environment for separating each project and to install dependencies separately
@@ -55,6 +56,7 @@ Now we create a virtualenvironment say "workspace"
 Now we install Python 2.7 and numpy
 
 **sudo apt-get install python2.7-dev**
+
 **pip install numpy**
 
 Now we will pull opencv from github
