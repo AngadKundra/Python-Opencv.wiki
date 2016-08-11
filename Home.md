@@ -38,6 +38,7 @@ We can create virtual environment for separating each project and to install dep
 Now we need to update our ~/.bashrc file
 
 **#virtualenv and virtualenvwrapper**
+
 **export WORKON_HOME=$HOME/.virtualenvs**
 **source /usr/local/bin/virtualenvwrapper.sh**
 
