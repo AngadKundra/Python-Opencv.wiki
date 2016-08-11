@@ -40,6 +40,7 @@ Now we need to update our ~/.bashrc file
 **#virtualenv and virtualenvwrapper**
 
 **export WORKON_HOME=$HOME/.virtualenvs**
+
 **source /usr/local/bin/virtualenvwrapper.sh**
 
 This will make sure that the virtualenv and virtualenvwrapper are loaded everytime you login.
