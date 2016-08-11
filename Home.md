@@ -34,6 +34,7 @@ Now we will install pip
 We can create virtual environment for separating each project and to install dependencies separately
 
 **sudo pip install virtualenv virtualenvwrapper**
+
 **sudo rm -rf ~/.cache/pip**
 
 Now we need to update our ~/.bashrc file
@@ -62,22 +63,31 @@ Now we install Python 2.7 and numpy
 Now we will pull opencv from github
 
 **cd ~**
+
 **git clone https://github.com/Itseez/opencv.git**
+
 **cd opencv**
+
 **git checkout 3.0.0**
 
 Now for the contrib pack like SURF,SIFT detectors
 
 **cd ~**
+
 **git clone https://github.com/Itseez/opencv_contrib.git**
+
 **cd opencv_contrib**
+
 **git checkout 3.0.0**
 
 Now we make the files
 
 **cd ~/opencv**
+
 **mkdir build**
+
 **cd build**
+
 **cmake -D CMAKE_BUILD_TYPE=RELEASE \**
 	**-D CMAKE_INSTALL_PREFIX=/usr/local \**
 	**-D INSTALL_C_EXAMPLES=ON \**
@@ -92,11 +102,13 @@ Finally compile
 Now after compiling successfully we need to install it
 
 **sudo make install**
+
 **sudo ldconfig**
 
 Now we need to link our virtual environment with site packages to be able to use OpenCV within our environment WorkSpace
 
 **cd ~/.virtualenvs/workspace/lib/python2.7/site-packages/**
+
 **ln -s /usr/local/lib/python2.7/site-packages/cv2.so cv2.so**
 
 This has successfully installed Opencv 3.0 with contrib pack into your system
@@ -104,7 +116,11 @@ This has successfully installed Opencv 3.0 with contrib pack into your system
 To check..
 
 **workon workspace**
+
 **python**
+
 **>>> import cv2**
+
 **>>> cv2.__version__**
+
 **'3.0.0' #Will be printed**
